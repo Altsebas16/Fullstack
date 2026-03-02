@@ -1,0 +1,10 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
+
+export default defineConfig({
+  plugins: [
+    react(),// habilita el jsx, sin importar react de forma individual
+    tailwindcss(), // habilita tailwindcss v4
+  ],
+})
